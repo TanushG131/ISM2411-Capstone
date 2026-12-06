@@ -1,5 +1,7 @@
 # Small-Business Loan Portfolio Analysis
 
+**Capstone Presentation Video:** [Watch my presentation on YouTube](https://www.youtube.com/watch?v=aqRe9TamyNI)
+
 ## Project Overview
 
 This project analyzes a dataset containing 5,000 small-business loan records. The goal is to examine loan performance, identify patterns in borrower risk, and understand how profitability varies across different industries.
